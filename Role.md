@@ -4,10 +4,10 @@ Uprawnienia
 * Administrator
     * Zarządza zasobami w sposób nieograniczony
 * Prowadzący
-    * Uczestniczy w zajęciach typu wykład, szkolenie, kurs, warsztaty, konferencja, spotkanie przewidzianych dla Prowadzących
+    * Uczestniczy w zajęciach typu wykład, szkolenie, kurs, warsztaty, konferencja, spotkanie
     * Tworzy zajęcia typu: wykład, laboratorium, projekt, konsulatcje, szkolenie, kurs, warsztaty, konferencja, spotkanie
 * Sekretarz
     * Tworzy zajęcia typu: seminarium
 * Student
-    * Uczestniczy w zajęciach typu wykład, laboratorium, projekt, konsulatcje, szkolenie, kurs, warsztaty, konferencja, spotkanie przewidzianych dla Studentów
+    * Uczestniczy w zajęciach typu wykład, laboratorium, projekt, konsulatcje, szkolenie, kurs, warsztaty, konferencja, spotkanie
     * Tworzy zajęcia typu: szkolenie, kurs, warsztaty, konferencja, spotkanie
