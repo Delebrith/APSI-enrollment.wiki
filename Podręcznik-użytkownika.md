@@ -19,6 +19,7 @@
 # Szczegółowy widok wydarzenia
 
 ![event details](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/event-details-view.png)
+![event details](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/event-details-view-signed-on.png)
 
 # Widok obecności
 
