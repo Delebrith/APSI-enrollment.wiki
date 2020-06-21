@@ -84,4 +84,4 @@ Pozycja _My payments_ z menu pozwala wyświetlić historię płatności.
 
 ![payments](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-payments-view.png)
 
-Dla każdej płatności są pokazywane jej identyfikatory, status oraz wydarzenie którego dotyczy. Kliniecie na wydarzenie pozwala wyświetlić jego szczegółowy opis.
+Dla każdej płatności są pokazywane jej identyfikatory, status oraz wydarzenie którego dotyczy. Klinięcie na wydarzenie pozwala wyświetlić jego szczegółowy opis.
