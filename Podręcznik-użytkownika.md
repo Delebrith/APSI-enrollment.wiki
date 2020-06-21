@@ -53,7 +53,12 @@ Pozycja _My attendances_ z menu pozwala wyświetlić listę obecności na spotka
 
 ![attendances view](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-attendances-view.png)
 
-TODO
+Wyświetlane są spotkania (nazwa wydarzenia, opis i czas trwania spotkania) wraz ze statusem obecności, jednym z
+* Unchecked
+* Present
+* Absent
+
+TODO pobranie listy 
 
 # Widok własnych wydarzeń
 
@@ -69,12 +74,14 @@ Pozycja _New event_ z menu pozwala utworzyć nowe wydarzenie.
 
 ![my events view](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/new-event-view.png)
 
-TODO
+Początkowe pola formularza pozwalają użytkownikowi ustawić szczegóły wydarzenia. Poniżej można dodać spotkania (konieczne jest przynajmniej jedno), dla których ustawia się opis, miejsce, czas rozpoczęcia i zakończenia oraz mówców (tutaj również, przynajmniej jednego). Aplikacja dba o to, aby w jednym miejscu w tym samym czasie odbywało się wyłącznie jedno spotkanie oraz aby każdy mówca był w tym samym czasie na tylko jednym spotkaniu. Wybór typu wydarzenia jest ograniczony i zależy od roli użytkownika.
+
+Aby zapisać wydarzenie wszystkie wymagane pola formularza muszą być wypełnione.
 
 # Widok historii płatności
 
-Pozycja _My payments_ z menu pozwala wyświetlić 
+Pozycja _My payments_ z menu pozwala wyświetlić historię płatności.
 
 ![payments](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-payments-view.png)
 
-TODO
+Dla każdej płatności są pokazywane jej identyfikatory, status oraz wydarzenie którego dotyczy. Kliniecie na wydarzenie pozwala wyświetlić jego szczegółowy opis.
