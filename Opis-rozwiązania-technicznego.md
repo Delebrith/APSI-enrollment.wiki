@@ -5,9 +5,25 @@ System składa się z trzech komponentów: aplikacji frond-end, aplikacji back-e
 Aplikacja back-end powstała przy użyciu języka Java 8 i bazuje na frameworku Springboot 2.2.5.RELEASE. Oprócz tego wykorzystuje różne biblioteki pozwalające na realizację funkcjonalności - są to między innymi Hibernate, Liquibase, Lombok, Jjwt czy Zxing. Aplikacja wykorzystuje również bibliotekę Swagger do tworzenia dokumentacji wystawianych usług.
 
 ### Moduł użytkownika
+Pozwala na zalogowanie przy użyciu loginu i hasła oraz odświeżenie tokenu autoryzacyjnego. Dostarcza też informacji o dostępności użytkowników, którzy mogliby poprowadzić wydarzenia.
+
 ### Moduł wydarzeń
+Dostarcza informacji o dostępnych wydarzeniach na które można się zapisać, o uprawnieniach do tworzenia wydarzeń oraz o wydarzeniach w których użytkownik bierze udział w określonej funkcji (organizator, prowadzący lub uczestnik). Umożliwia zarejestrowanie nowego wydarzenia. 
+
 ### Moduł zapisów
+Pozwala zapisać się na wydarzenie oraz uzyskać informację o historii zapisów danego użytkownika.
+
+### Moduł miejsc
+Pozwala uzyskać informacje o dostępności miejsc na wydarzenie o konkretnej dacie i liczbie uczestników.
+
 ### Moduł obecności
+Umożliwia uzyskanie listy obecności użytkowników na spotkaniach danego wydarzenia, uzyskanie historii obecności danego użytkownika na wydarzeniach. Dostarcza możliwość uzyskania kodu QR stanowiącego wejściówkę na wydarzenie oraz możliwość sprawdzenia wejściówki (tożsamego ze sprawdzeniem obecności).
+
+### Moduł płatności
+Umożliwia zarejestrowanie nowej płatności użytkownika oraz odczytanie historii jego płatności. Dostarcza również usługę finalizacji płatności, z której korzysta zewnętrzny dostawca - PayU.
+
+### Moduł kodów QR
+Pozwala na generację kodu QR w zadanym rozmiarze kodującego określony tekst.
 
 ## Aplikacja front-end
 // TODO technologie i moduły
