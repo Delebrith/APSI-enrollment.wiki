@@ -1,9 +1,8 @@
 # Opis komponentów systemu
-
 System składa się z trzech komponentów: aplikacji frond-end, aplikacji back-end oraz bazy danych. Poniżej przedstawiono dokładny opis konstrukcji poszczególnych komponentów.
 
 ## Aplikacja back-end
-// TODO technologie
+Aplikacja back-end powstała przy użyciu języka Java 8 i bazuje na frameworku Springboot 2.2.5.RELEASE. Oprócz tego wykorzystuje różne biblioteki pozwalające na realizację funkcjonalności - są to między innymi Hibernate, Liquibase, Lombok, Jjwt czy Zxing. Aplikacja wykorzystuje również bibliotekę Swagger do tworzenia dokumentacji wystawianych usług.
 
 ### Moduł użytkownika
 ### Moduł wydarzeń
