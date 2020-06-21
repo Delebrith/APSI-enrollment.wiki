@@ -1,38 +1,80 @@
 # Ekran logowania
 
+Po wejściu na stronę widoczny jest ekran logowania.
+
 ![login screen](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/login-screen.png)
+
+Po lewej stronie ekranu jest panel gdzie użytkownik może wprowadzić login i hasło aby się zalogować
+
+Po zalogowaniu widoczny użytkownik przekierowywany jest do ekranu głównego.
 
 # Ekran główny
 
 ![main screen](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/main-screen.png)
 
+Większość ekranu zajmuje obecny widok.
+
 ## Menu
+
+Nawigacja między widokami odbywa się przy użyciu menu po lewej stronie ekranu.
 
 ## Wylogowanie
 
+Na górze ekranu, po prawej stronie, jest widoczny adres email obecnie zalogowanego użytkownika.
+
 ![main screen with logout](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/main-screen-logout.png)
+
+Kliknięcie na niego wyświetla możliwość wylogowania się z aplikacji.
 
 # Widok wszysktich wydarzeń
 
+Pozycja _All events_ z menu pozwala wyświetlić listę wszystkich wydarzeń.
+
 ![all events](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/all-events-view.png)
 
-# Szczegółowy widok wydarzenia
+Wydarzenia są wyświetlane w tabelce. Na stronę wyświetlanych jest 10, 20, 50 albo 100 pozycji. Liczbę wyświetlanych pozycji można ustawić na dole tabelki.
+
+W tabelce widoczna jest nazwa, opis, typ wydarzenia i czas w którym się odbywają spotkania. Wydarzenia można sortować i filtrować zarówno po nazwie jak i opisie.
+
+Kliknięcie na nazwę wydarzenia wyświetla jego szczegóły.
+
+## Szczegółowy widok wydarzenia
 
 ![event details](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/event-details-view.png)
 ![event details](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/event-details-view-signed-up.png)
 
+Okno szczegółów wydarzenia pokazuje jego nazwę, opis, typ, limit uczestników i koszt. Wylistowane są również spotkania odbywające się w ramach tego wydarzenia, wraz z ich opisem, czasem rozpoczęcia i zakończenia, miejscem gdzie się odbywa oraz mówcami.
+
+Widok ten pozwala również na zapisanie się na wydarzenie. Jeżeli to wydarzenie jest płatne, użytkownik zostaje przekierowany na zewnętrzną stronę w celu uiszczenia płatności.
+
 # Widok obecności
+
+Pozycja _My attendances_ z menu pozwala wyświetlić listę obecności na spotkaniach.
 
 ![attendances view](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-attendances-view.png)
 
+TODO
+
 # Widok własnych wydarzeń
 
-![my events view](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/login-screen.png)
-
-# Formularz tworzenia wydarzenia
+Pozycja _My events_ z menu pozwala wyświetlić listę obecności na spotkaniach.
 
 TODO SCREEN
 
+TODO
+
+# Formularz tworzenia wydarzenia
+
+Pozycja _New event_ z menu pozwala utworzyć nowe wydarzenie.
+
+![my events view](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/new-event-view.png)
+
+TODO
+
 # Widok historii płatności
 
+Pozycja _My payments_ z menu pozwala wyświetlić 
+
 ![payments](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-payments-view.png)
+
+TODO
