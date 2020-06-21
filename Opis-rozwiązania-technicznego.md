@@ -27,6 +27,7 @@ Pozwala na generację kodu QR w zadanym rozmiarze kodującego określony tekst.
 
 ## Aplikacja front-end
 // TODO technologie i moduły
+
 Do stworzenia aplikacji zastosowane zostały następujące technologie: 
  - [Angular 9](https://angular.io/) - framework przeznaczony do rworzenia aplikacji webowych
  - [Clarity Design](https://clarity.design) - pakiet komponentów UI/UX dla frameworku Angular
