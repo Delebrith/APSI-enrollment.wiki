@@ -29,10 +29,10 @@ Pozwala na generację kodu QR w zadanym rozmiarze kodującego określony tekst.
 // TODO technologie i moduły
 
 Do stworzenia aplikacji zastosowane zostały następujące technologie: 
- - [Angular 9](https://angular.io/) - framework przeznaczony do rworzenia aplikacji webowych
+ - [Angular 9](https://angular.io/) - framework przeznaczony do tworzenia aplikacji webowych
  - [Clarity Design](https://clarity.design) - pakiet komponentów UI/UX dla frameworku Angular
  - [ngx-translate](https://github.com/ngx-translate/core) - pakiet lokalizacji (i18n) dla frameworku Angular
- - [jsPDF](https://github.com/MrRio/jsPDF) - biblioteka pozwalająca na generowanie plikow PDF z kodu JS
+ - [jsPDF](https://github.com/MrRio/jsPDF) - biblioteka pozwalająca na generowanie plików PDF z kodu JS
 
 ### Moduł logowania
 
@@ -74,7 +74,7 @@ Wyświetla 3 tabele przedstawiające kolejno:
 - wydarzenia, na których użytkownik jest prowadzącym,
 - wydarzenia, których użytkownik jest organizatorem. 
 
-Dodatkowo pozawala na pobranie listy wydarzeń, na które użytkownik jest zapisany
+Dodatkowo pozwala na pobranie listy wydarzeń, na które użytkownik jest zapisany
 w formacie raportu PDF.
 
 ### Widok szczegółów wydarzenia
@@ -84,6 +84,6 @@ Pozwala na podgląd szczegółów wydarzenia wraz z listami obecności dla meeti
 
 Wspierane bazy danych to PostgreSQL (zalecana na środowisku produkcyjnym) oraz H2 (środowisko deweloperskie).
 
-Schemat bazy danych jest ściśle związany z modelem dziedziny przedstawionym na stronie [Model](https://github.com/Delebrith/APSI-enrollment/wiki/Model). Schemat ilustruje rysunek poniżej. Na schemacie nie uwzględniono tabel wykorzystywanych przez Liquibase (wersjonowanie) i Quartz (chron job) które znajdują się w bazie.
+Schemat bazy danych jest ściśle związany z modelem dziedziny przedstawionym na stronie [Model](https://github.com/Delebrith/APSI-enrollment/wiki/Model). Schemat ilustruje rysunek poniżej. Na schemacie nie uwzględniono tabel wykorzystywanych przez Liquibase (wersjonowanie) i Quartz (cron job) które znajdują się w bazie.
 
 ![db-scheme](https://i.imgur.com/zYnrXbn.png)
