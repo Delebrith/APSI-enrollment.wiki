@@ -2,7 +2,7 @@
 System składa się z trzech komponentów: aplikacji frond-end, aplikacji back-end oraz bazy danych. Poniżej przedstawiono dokładny opis konstrukcji poszczególnych komponentów.
 
 ## Aplikacja back-end
-Aplikacja back-end powstała przy użyciu języka Java 8 i bazuje na frameworku Springboot 2.2.5.RELEASE. Oprócz tego wykorzystuje różne biblioteki pozwalające na realizację funkcjonalności - są to między innymi Hibernate, Liquibase, Lombok, Jjwt czy Zxing. Aplikacja wykorzystuje również bibliotekę Swagger do tworzenia dokumentacji wystawianych usług.
+Aplikacja back-end powstała przy użyciu języka Java 8 i bazuje na frameworku Springboot 2.2.5.RELEASE. Oprócz tego wykorzystuje różne biblioteki pozwalające na realizację funkcjonalności - są to między innymi Hibernate, Liquibase, Quartz, Lombok, Jjwt czy Zxing. Aplikacja wykorzystuje również bibliotekę Swagger do tworzenia dokumentacji wystawianych usług.
 
 ### Moduł użytkownika
 Pozwala na zalogowanie przy użyciu loginu i hasła oraz odświeżenie tokenu autoryzacyjnego. Dostarcza też informacji o dostępności użytkowników, którzy mogliby poprowadzić wydarzenia.
@@ -37,4 +37,5 @@ Do stworzenia aplikacji zastosowane zostały następujące technologie:
 ## Baza danych
 Wspierane bazy danych to PostgreSQL (zalecana na środowisku produkcyjnym) oraz H2 (środowisko deweloperskie).
 
-Schemat bazy danych jest ściśle związany z modelem dziedziny przedstawionym na stronie [Model](https://github.com/Delebrith/APSI-enrollment/wiki/Model). 
+Schemat bazy danych jest ściśle związany z modelem dziedziny przedstawionym na stronie [Model](https://github.com/Delebrith/APSI-enrollment/wiki/Model). Schemat bazy danych przedstawia rysunek poniżej. Poza tabelami na schemacie w bazie znajdują się też tabele generowane przez Liquibase oraz Quartz.
+![db scheme](https://imgur.com/a/QNfHH6e)
