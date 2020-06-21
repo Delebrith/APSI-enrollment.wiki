@@ -38,4 +38,5 @@ Do stworzenia aplikacji zastosowane zostały następujące technologie:
 Wspierane bazy danych to PostgreSQL (zalecana na środowisku produkcyjnym) oraz H2 (środowisko deweloperskie).
 
 Schemat bazy danych jest ściśle związany z modelem dziedziny przedstawionym na stronie [Model](https://github.com/Delebrith/APSI-enrollment/wiki/Model). Schemat bazy danych przedstawia rysunek poniżej. Poza tabelami na schemacie w bazie znajdują się też tabele generowane przez Liquibase oraz Quartz.
-![db scheme](https://imgur.com/a/QNfHH6e)
+
+![db scheme](https://imgur.com/zYnrXbn)
