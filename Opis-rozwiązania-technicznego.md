@@ -81,4 +81,6 @@ w formacie raportu pdf.
 
 Wspierane bazy danych to PostgreSQL (zalecana na środowisku produkcyjnym) oraz H2 (środowisko deweloperskie).
 
-Schemat bazy danych jest ściśle związany z modelem dziedziny przedstawionym na stronie [Model](https://github.com/Delebrith/APSI-enrollment/wiki/Model). 
+Schemat bazy danych jest ściśle związany z modelem dziedziny przedstawionym na stronie [Model](https://github.com/Delebrith/APSI-enrollment/wiki/Model). Schemat ilustruje rysunek poniżej. Na schemacie nie uwzględniono tabel wykorzystywanych przez Liquibase (wersjonowanie) i Quartz (chron job) które znajdują się w bazie.
+
+![db-scheme](https://i.imgur.com/zYnrXbn.png)
