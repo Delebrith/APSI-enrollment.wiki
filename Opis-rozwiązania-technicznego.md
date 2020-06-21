@@ -27,6 +27,11 @@ Pozwala na generację kodu QR w zadanym rozmiarze kodującego określony tekst.
 
 ## Aplikacja front-end
 // TODO technologie i moduły
+Do stworzenia aplikacji zastosowane zostały następujące technologie: 
+ - [Angular 9](https://angular.io/) - framework przeznaczony do rworzenia aplikacji webowych
+ - [Clarity Design](https://clarity.design) - pakiet komponentów UI/UX dla frameworku Angular
+ - [ngx-translate](https://github.com/ngx-translate/core) - pakiet lokalizacji (i18n) dla frameworku Angular
+ - [jsPDF](https://github.com/MrRio/jsPDF) - biblioteka pozwalająca na generowanie plikow PDF z kodu JS
 
 ## Baza danych
 Wspierane bazy danych to PostgreSQL (zalecana na środowisku produkcyjnym) oraz H2 (środowisko deweloperskie).
