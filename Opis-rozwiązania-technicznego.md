@@ -75,7 +75,10 @@ Wyświetla 3 tabele przedstawiające kolejno:
 - wydarzenia, których użytkownik jest organizatorem. 
 
 Dodatkowo pozawala na pobranie listy wydarzeń, na które użytkownik jest zapisany
-w formacie raportu pdf.
+w formacie raportu PDF.
+
+### Widok szczegółów wydarzenia
+Pozwala na podgląd szczegółów wydarzenia wraz z listami obecności dla meetingów wchodzących w skłąd danego wydarzenia. Możliwy jest eksport list obecności dla danego meetingu do pliku PDF. Możliwe jest także sprawdzenie obecności przez zeskanowanie kodu QR.
 
 ## Baza danych
 
