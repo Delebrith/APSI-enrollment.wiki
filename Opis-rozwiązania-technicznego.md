@@ -2,7 +2,7 @@
 System składa się z trzech komponentów: aplikacji frond-end, aplikacji back-end oraz bazy danych. Poniżej przedstawiono dokładny opis konstrukcji poszczególnych komponentów.
 
 ## Aplikacja back-end
-Aplikacja back-end powstała przy użyciu języka Java 8 i bazuje na frameworku Springboot 2.2.5.RELEASE. Oprócz tego wykorzystuje różne biblioteki pozwalające na realizację funkcjonalności - są to między innymi Hibernate, Liquibase, Quartz, Lombok, Jjwt czy Zxing. Aplikacja wykorzystuje również bibliotekę Swagger do tworzenia dokumentacji wystawianych usług.
+Aplikacja back-end powstała przy użyciu języka Java 8 i bazuje na frameworku Springboot 2.2.5.RELEASE. Oprócz tego wykorzystuje różne biblioteki pozwalające na realizację funkcjonalności - są to między innymi Hibernate, Liquibase, Lombok, Jjwt czy Zxing. Aplikacja wykorzystuje również bibliotekę Swagger do tworzenia dokumentacji wystawianych usług.
 
 ### Moduł użytkownika
 Pozwala na zalogowanie przy użyciu loginu i hasła oraz odświeżenie tokenu autoryzacyjnego. Dostarcza też informacji o dostępności użytkowników, którzy mogliby poprowadzić wydarzenia.
@@ -34,9 +34,51 @@ Do stworzenia aplikacji zastosowane zostały następujące technologie:
  - [ngx-translate](https://github.com/ngx-translate/core) - pakiet lokalizacji (i18n) dla frameworku Angular
  - [jsPDF](https://github.com/MrRio/jsPDF) - biblioteka pozwalająca na generowanie plikow PDF z kodu JS
 
+### Moduł logowania
+
+Moduł logowania wyświetla prosty formularz login, hasło, który pozwala użytkownikowi aplikacji na zalogowanie się do swojej strony.
+
+### Moduł użytkownika
+
+Moduł użytkownika składa się z kilku widoków pozwalających użytkownikowi na przeglądanie, zapisywanie się, tworzenie i opłacanie wydarzeń oraz na pobieranie niektórych z tych informacji w formacie raportu pdf.
+
+### Widok tworzenia wydarzenia
+
+Pozwala na stworzenie nowego wydarzenia. Ustawienie jego nazwy, opisu, typu, limitu uczestników, kosztu zapisu oraz wszystkich spotkań wraz z datami rozpoczęcia i zakończenia, salami, w których odbędą się spotkania i osobami, które będą prowadzić dane spotkania.
+
+### Widok szczegółów wydarzenia
+
+Jest to widok pomocniczy, używany przez inne widoki jako modal.
+Pozwala na przeglądanie szczegółów wydarzenia wraz z powiązanymi z nim spotkaniami.
+Pozwala też na zapisane się na wydarzenie i opłacenie go przez przekierowanie
+do serwisu PayU. 
+
+### Widok płatności
+
+Pozwala użytkownikowi na przejrzenie wszystkich jego płatności. Zarówno oczekujących jak i już wykonanych.
+
+### Widok obecności
+
+Pozwala użytkownikowi na przejrzenie jego statusu obecności na zapisane wydarzenia. Pozwala również
+na pobranie danych o obecnościach danego użytkownika w formacie raportu pdf.
+
+### Widok wszystkich wydarzeń
+
+Pozwala na przeglądanie wszystkich wydarzeń. Przez użycie widoku szczegółów wydarzenia
+pozwala na zapisywanie się i opłacanie dowolnego wydarzenia.
+
+### Widok wydarzeń użytkownika
+
+Wyświetla 3 tabele przedstawiające kolejno:
+- wydarzenia, na które użytkownik jest zapisany,
+- wydarzenia, na których użytkownik jest prowadzącym,
+- wydarzenia, których użytkownik jest organizatorem. 
+
+Dodatkowo pozawala na pobranie listy wydarzeń, na które użytkownik jest zapisany
+w formacie raportu pdf.
+
 ## Baza danych
+
 Wspierane bazy danych to PostgreSQL (zalecana na środowisku produkcyjnym) oraz H2 (środowisko deweloperskie).
 
-Schemat bazy danych jest ściśle związany z modelem dziedziny przedstawionym na stronie [Model](https://github.com/Delebrith/APSI-enrollment/wiki/Model). Schemat bazy danych przedstawia rysunek poniżej. Poza tabelami na schemacie w bazie znajdują się też tabele generowane przez Liquibase oraz Quartz.
-
-![db scheme](https://imgur.com/zYnrXbn)
+Schemat bazy danych jest ściśle związany z modelem dziedziny przedstawionym na stronie [Model](https://github.com/Delebrith/APSI-enrollment/wiki/Model). 
