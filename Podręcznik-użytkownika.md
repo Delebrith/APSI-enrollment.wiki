@@ -47,7 +47,7 @@ Okno szczegółów wydarzenia pokazuje jego nazwę, opis, typ, limit uczestnikó
 
 Widok ten pozwala również na zapisanie się na wydarzenie. Jeżeli to wydarzenie jest płatne, użytkownik zostaje przekierowany na zewnętrzną stronę w celu uiszczenia płatności.
 
-Jeżeli szczegóły wydarzenia został otwarte z widoku utworzonych wydarzeń albo z widoku wydarzeń na których jest się mówcą, możliwe jest sprawdzenie obecności oraz pobranie listy obecności dla danego spotkania.
+Jeżeli szczegóły wydarzenia został otwarte z widoku utworzonych wydarzeń albo z widoku wydarzeń na których użytkownik jest mówcą, możliwe jest sprawdzenie obecności oraz pobranie listy obecności dla danego spotkania.
 
 ## Sprawdzanie obecności
 
@@ -68,21 +68,27 @@ Wyświetlane są spotkania (nazwa wydarzenia, opis i czas trwania spotkania) wra
 * Present
 * Absent
 
-W celu sprawdzenia obecności, z tego widoku można wyświetlić QR code dla danego spotkania:
+W celu sprawdzenia obecności, z tego widoku uzytkownik może wyświetlić QR code dla danego spotkania:
 
 ![attendances view](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-attendances-qr.png)
 
-Widok obecności pozwala również pobrać listę swoich obecności w postaci pliku pdf:
+Widok obecności pozwala również pobrać listę obecności użytkownika w postaci pliku pdf:
 
 ![attendances pdf](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-attendances-pdf.png)
 
 # Widok własnych wydarzeń
 
-Pozycja _My events_ z menu pozwala wyświetlić listę obecności na spotkaniach.
+Pozycja _My events_ z menu pozwala wydarzenia z którymi użytkownik jest związany.
 
-TODO SCREEN
+![my events](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-events.png)
 
-TODO
+Widok składa się z trzech tabel. Pierwsza pokazuje wydarzenia na które użytkownik jest zapisany. Druga pokazuje wydarzenia na których użytkownik został wskazany jako mówca. Trzecia pokazuje wydarzenia które użytkownik utrworzył.
+
+Szczegółowy widok wydarzeń na których użytkownik jest mówcą albo które użytkownik utworzył pozwala sprawdzić obecność.
+
+Listę wydarzeń na które użytkownik jest zapisany można pobrać w formacie pdf:
+
+![my enrollments pdf](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-enrollments.png)
 
 # Formularz tworzenia wydarzenia
 
