@@ -10,13 +10,12 @@ Po zalogowaniu widoczny użytkownik przekierowywany jest do ekranu głównego.
 
 # Ekran główny
 
-![main screen](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/main-screen.png)
-
-Większość ekranu zajmuje obecny widok.
+Większość ekranu zajmuje obecny widok. Po jego lewej stronie jest rozwijany pasek menu a nad nim jest pasek z nazwą aplikacji i adresem email obecnego użytkownika.
 
 ## Menu
+![menu view](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/menu-view.png)
 
-Nawigacja między widokami odbywa się przy użyciu menu po lewej stronie ekranu.
+Nawigacja między widokami odbywa się przy użyciu menu po lewej stronie ekranu. Rozwinięcie menu pozwala zobaczyć nazwy stron.
 
 ## Wylogowanie
 
@@ -42,10 +41,21 @@ Kliknięcie na nazwę wydarzenia wyświetla jego szczegóły.
 
 ![event details](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/event-details-view.png)
 ![event details](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/event-details-view-signed-up.png)
+![event details](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/event-details-owner.png)
 
 Okno szczegółów wydarzenia pokazuje jego nazwę, opis, typ, limit uczestników i koszt. Wylistowane są również spotkania odbywające się w ramach tego wydarzenia, wraz z ich opisem, czasem rozpoczęcia i zakończenia, miejscem gdzie się odbywa oraz mówcami.
 
 Widok ten pozwala również na zapisanie się na wydarzenie. Jeżeli to wydarzenie jest płatne, użytkownik zostaje przekierowany na zewnętrzną stronę w celu uiszczenia płatności.
+
+Jeżeli szczegóły wydarzenia został otwarte z widoku utworzonych wydarzeń albo z widoku wydarzeń na których jest się mówcą, możliwe jest sprawdzenie obecności oraz pobranie listy obecności dla danego spotkania.
+
+## Sprawdzanie obecności
+
+![scan qr](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/scan-qr.png)
+![scan qr](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/scan-qr-app.png)
+![scan qr](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/scan-qr-ok.png)
+
+Sprawdzanie obecności odbywa się przy użyciu aplikacji [Barcode scanner](https://play.google.com/store/apps/details?id=com.google.zxing.client.android). Jeżeli obecność była sprawdzana, na godzinę po zakończeniu spotkania wszyscy uczestnicy co nie mieli jej sprawdzonej mają ustawiony status obecności na nieobecny.
 
 # Widok obecności
 
@@ -58,7 +68,13 @@ Wyświetlane są spotkania (nazwa wydarzenia, opis i czas trwania spotkania) wra
 * Present
 * Absent
 
-TODO pobranie listy 
+W celu sprawdzenia obecności, z tego widoku można wyświetlić QR code dla danego spotkania:
+
+![attendances view](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-attendances-qr.png)
+
+Widok obecności pozwala również pobrać listę swoich obecności w postaci pliku pdf:
+
+![attendances pdf](https://github.com/Delebrith/APSI-enrollment/blob/wiki-screens/wiki/my-attendances-pdf.png)
 
 # Widok własnych wydarzeń
 
