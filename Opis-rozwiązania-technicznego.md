@@ -26,7 +26,6 @@ Umożliwia zarejestrowanie nowej płatności użytkownika oraz odczytanie histor
 Pozwala na generację kodu QR w zadanym rozmiarze kodującego określony tekst.
 
 ## Aplikacja front-end
-// TODO technologie i moduły
 
 Do stworzenia aplikacji zastosowane zostały następujące technologie: 
  - [Angular 9](https://angular.io/) - framework przeznaczony do tworzenia aplikacji webowych
